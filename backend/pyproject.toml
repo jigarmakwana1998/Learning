@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = [
     "browser-mcp",
     "course-mcp",
-    "cryptography>=50,<51",
+    "cryptography>=50,<52",
     "deepagents>=0.5.4,<1",
     "email-validator>=2.2,<3",
     "fastapi>=0.115,<1",
